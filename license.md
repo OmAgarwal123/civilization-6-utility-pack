@@ -153,6 +153,6 @@ noticed — both by other players and by the anti-cheat.
 
 ---
 
-*civilization-6-utility-pack · Updated 2026-12-15 · Shared under the MIT License*
+*civilization-6-utility-pack · Updated 2026-12-16 · Shared under the MIT License*
 
-<!-- rev 2026-12-15 -->
+<!-- rev 2026-12-16 -->

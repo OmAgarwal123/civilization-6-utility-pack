@@ -153,4 +153,4 @@ noticed — both by other players and by the anti-cheat.
 
 ---
 
-*civilization-6-utility-pack · Updated 2026-12-23 · Shared under the MIT License*
+*civilization-6-utility-pack · Updated 2026-12-24 · Shared under the MIT License*
